@@ -1,2 +1,112 @@
-# folio-releases
-Folio 桌面阅读器 · Windows 版本发布与更新
+<p align="center">
+  <img src="assets/folio-chibi.png" width="96" alt="Folio 的读书少女">
+</p>
+<h1 align="center">Folio</h1>
+<p align="center"><strong>在 Windows 上读外刊、原著与 PDF</strong></p>
+<p align="center">从一页英文开始，随手查词、对照译文，把值得重读的句子留在笔记里。</p>
+<p align="center">
+  <a href="https://github.com/huwei040614/folio-releases/releases/download/v0.19.1/Folio-Setup-0.19.1-x64.exe"><strong>下载 Windows x64 版</strong></a>　 · 　
+  <a href="#下载与安装">其他版本</a>　 · 　
+  <a href="#界面一览">界面一览</a>　 · 　
+  <a href="#更新日志">更新日志</a>
+</p>
+
+<a href="assets/0.19.1/01-home.png"><img src="assets/0.19.1/01-home.png" alt="Folio 浅色书架，显示上次阅读、学习任务和近 28 天的阅读记录" width="100%"></a>
+
+<p align="center"><sub>Folio 0.19.1　 · 　Windows x64 / ARM64　 · 　截图中的书架分组和阅读时长使用演示数据</sub></p>
+
+## 下载与安装
+
+| 架构 | 适用设备 | 安装版 EXE | 免安装版 ZIP |
+| :--- | :--- | :--- | :--- |
+| **x64** | Intel 或 AMD 处理器的 Windows 电脑 | [下载安装包](https://github.com/huwei040614/folio-releases/releases/download/v0.19.1/Folio-Setup-0.19.1-x64.exe) | [下载 ZIP](https://github.com/huwei040614/folio-releases/releases/download/v0.19.1/Folio-Portable-0.19.1-x64.zip) |
+| **arm64** | Windows on Arm 设备 | [下载安装包](https://github.com/huwei040614/folio-releases/releases/download/v0.19.1/Folio-Setup-0.19.1-arm64.exe) | [下载 ZIP](https://github.com/huwei040614/folio-releases/releases/download/v0.19.1/Folio-Portable-0.19.1-arm64.zip) |
+
+不确定选哪一版？在 Windows 设置中搜索「系统类型」，查看处理器架构。免安装版请完整解压到新文件夹，再运行 `Folio.exe`。
+
+[查看 0.19.1 全部文件](https://github.com/huwei040614/folio-releases/releases/tag/v0.19.1)　 · 　[下载 SHA-256 校验表](https://github.com/huwei040614/folio-releases/releases/download/v0.19.1/SHA256SUMS.txt)　 · 　[浏览历史版本](https://github.com/huwei040614/folio-releases/releases)
+
+<details>
+<summary><strong>升级、离线词库与兼容性说明</strong></summary>
+
+- **升级**　可在「设置 → 通用设置 → 软件更新」检查更新。手动升级前建议导出整库备份，从系统托盘退出 Folio，再运行安装包。
+- **离线词库**　基础词典随应用提供。可在「查词 → 词库下载」扩展词库，或下载 [WordNet](https://github.com/huwei040614/folio-releases/releases/download/v0.19.1/wn.foliolex) 和 [Wiktionary](https://github.com/huwei040614/folio-releases/releases/download/v0.19.1/wiki.foliolex) 后在词库面板导入，无需解压。
+- **ARM64**　混元本地推理组件依赖 Windows 的 x64 兼容支持，显卡加速取决于设备与驱动。
+- **文件校验**　安装程序未进行 Windows 代码签名，系统可能提示未知发布者。可使用上方 SHA-256 校验表核对下载文件。应用更新清单已单独签名。
+
+</details>
+
+## 界面一览
+
+### 从书架挑一本书
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="assets/0.19.1/02-shelf.png"><img src="assets/0.19.1/02-shelf.png" alt="拖放整理" width="100%"></a>
+      <br><strong>拖放整理</strong><br>拖到封面中央松手即可成格，拖到边缘或间隙可以换位。
+    </td>
+    <td width="50%" valign="top">
+      <a href="assets/0.19.1/03-gallery.png"><img src="assets/0.19.1/03-gallery.png" alt="悬浮书架格" width="100%"></a>
+      <br><strong>悬浮书架格</strong><br>滚轮切换封面，点击中间的一本开始阅读。拖到周围空白处即可移出。
+    </td>
+  </tr>
+</table>
+
+### 原文与译文，逐段对照
+
+<a href="assets/0.19.1/08-walden.png"><img src="assets/0.19.1/08-walden.png" alt="《瓦尔登湖》双语阅读界面，英文原文下方按段落显示中文译文" width="100%"></a>
+
+遇到长句时，可以留在原文位置对照译文，或进入逐句精读。查过的词和写下的笔记都能回到原文复习。
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="assets/0.19.1/04-night.png"><img src="assets/0.19.1/04-night.png" alt="夜间书架" width="100%"></a>
+      <br><strong>夜间书架</strong><br>点击侧栏的日夜开关，书架和侧栏随之切换配色。
+    </td>
+    <td width="50%" valign="top">
+      <a href="assets/0.19.1/05-preferences.png"><img src="assets/0.19.1/05-preferences.png" alt="阅读偏好" width="100%"></a>
+      <br><strong>阅读偏好</strong><br>选择滚动或翻页，自定义纸张、字号、行距和阅读痕迹。
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="assets/0.19.1/06-translation.png"><img src="assets/0.19.1/06-translation.png" alt="翻译模型" width="100%"></a>
+      <br><strong>翻译模型</strong><br>选择内置翻译、混元本地部署或自配 AI 服务，还能用例句对比翻译效果。
+    </td>
+    <td width="50%" valign="top">
+      <a href="assets/0.19.1/07-backup.png"><img src="assets/0.19.1/07-backup.png" alt="书库备份" width="100%"></a>
+      <br><strong>书库备份</strong><br>整库迁移时保留原文件与阅读记录，也可以单独导出学习资料。
+    </td>
+  </tr>
+</table>
+
+## 更新日志
+
+### [0.19.1](https://github.com/huwei040614/folio-releases/releases/tag/v0.19.1)　自由书架与阅读概览
+
+- **整理书架**　拖动时，沿途书籍会让位。看到「松开成格」或「松开加入」即可放下，无需等待。书架格可以改名、整体移动或右键解散。
+- **继续阅读**　最近读过的书或所在书架格会临时排到最前。换书后，之前那本回到手动安排的位置。格内有 5 本及以上时支持首尾循环浏览。
+- **阅读记录**　首页展示今天的阅读时长和近 28 天的阅读情况。切到后台或连续 5 分钟没有操作时暂停计时。
+- **界面与动效**　新增读书少女和日夜切换，优化网格与列表切换，修复从翻译模型返回设置时的闪白。PDF 原版翻页和缩放选项直接可见。
+- **整库备份**　新增手动顺序、最近阅读置顶状态与每日阅读时长。同一天的时长合并时保留较大值，避免重复计算。
+
+### 此前版本
+
+| 版本 | 更新主题 | 主要变化 |
+| :--- | :--- | :--- |
+| [0.19.0](https://github.com/huwei040614/folio-releases/releases/tag/v0.19.0) | **本地翻译与 GPU 加速** | 随包提供混元 Hy-MT3 1.8B，可选 7B。支持 Vulkan 加速、CPU 推理、本机试跑和例句对比。 |
+| [0.18.5](https://github.com/huwei040614/folio-releases/releases/tag/v0.18.5) | **逐段阅读与复习入口** | 逐段浏览可按书切换，PDF 重排支持按屏翻页。生词本与 Anki 可分别复习，书架和阅读页共用阅读偏好。 |
+| [0.18.4](https://github.com/huwei040614/folio-releases/releases/tag/v0.18.4) | **试卷写作与翻译** | 分开保存写作和翻译草稿，保留 172 份离线非听力真题。复习时可放大查看和翻面。 |
+| [0.18.3](https://github.com/huwei040614/folio-releases/releases/tag/v0.18.3) | **专注阅读与练习续写** | 改进专注阅读和书签，听写、回译支持保留草稿。返回试卷可以从之前的位置继续答题。 |
+| [0.18.2](https://github.com/huwei040614/folio-releases/releases/tag/v0.18.2) | **Windows 双架构** | 增加 Windows ARM64 版本，按架构提供安装和免安装包。升级时校验签名更新清单。 |
+| [0.18.1](https://github.com/huwei040614/folio-releases/releases/tag/v0.18.1) | **新手引导** | 加入从书架开始的 28 步交互引导，按章节练习阅读、查词、提问与逐句精读。 |
+| [0.18.0](https://github.com/huwei040614/folio-releases/releases/tag/v0.18.0) | **上下文查词与离线词库** | 查词时保留原文语境，同一生词可以追加多条例句。支持扩展 WordNet、Wiktionary 离线词库和导入 MDX 词典。 |
+
+---
+
+<p align="center"><a href="https://github.com/huwei040614/folio-releases/releases/latest">获取最新版本</a>　 · 　<a href="#readme">回到顶部 ↑</a></p>
