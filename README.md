@@ -5,7 +5,7 @@
 <p align="center"><strong>在 Windows 上读外刊、原著与 PDF</strong></p>
 <p align="center">从一页英文开始，随手查词、对照译文，把值得重读的句子留在笔记里。</p>
 <p align="center">
-  <a href="https://github.com/huwei040614/folio-releases/releases/download/v0.20.0/Folio-Setup-0.20.0-x64.exe"><strong>下载 Windows x64 版</strong></a>　 · 　
+  <a href="https://github.com/huwei040614/folio-releases/releases/download/v0.20.0/Folio-Setup-0.20.0-x64-Lite.exe"><strong>轻量版 · 445 MB</strong></a>　 · 　<a href="https://github.com/huwei040614/folio-releases/releases/download/v0.20.0/Folio-Setup-0.20.0-x64.exe"><strong>完整版 · 1.84 GB</strong></a>　 · 　
   <a href="#下载与安装">其他版本</a>　 · 　
   <a href="#界面一览">界面一览</a>　 · 　
   <a href="#更新日志">更新日志</a>
@@ -17,14 +17,51 @@
 
 ## 下载与安装
 
-| 架构 | 适用设备 | 安装版 EXE | 免安装版 ZIP |
+**想先开始阅读，选轻量版。需要在离线环境里直接使用混元，选完整版。** 两版都可在本机阅读、查词、朗读、记笔记和复习，也都内置 Bergamot 和 OPUS-MT 翻译。
+
+| Windows 版本 | 安装包 | 混元 1.8B | 免安装版 |
 | :--- | :--- | :--- | :--- |
-| **x64** | Intel 或 AMD 处理器的 Windows 电脑 | [下载安装包](https://github.com/huwei040614/folio-releases/releases/download/v0.20.0/Folio-Setup-0.20.0-x64.exe) | [下载 ZIP](https://github.com/huwei040614/folio-releases/releases/download/v0.20.0/Folio-Portable-0.20.0-x64.zip) |
-| **arm64** | Windows on Arm 设备 | [下载安装包](https://github.com/huwei040614/folio-releases/releases/download/v0.20.0/Folio-Setup-0.20.0-arm64.exe) | [下载 ZIP](https://github.com/huwei040614/folio-releases/releases/download/v0.20.0/Folio-Portable-0.20.0-arm64.zip) |
+| **轻量版 · x64** | [下载 EXE · 445 MB](https://github.com/huwei040614/folio-releases/releases/download/v0.20.0/Folio-Setup-0.20.0-x64-Lite.exe) | 按需下载，约 1.35 GB | 暂未提供 |
+| **完整版 · x64** | [下载 EXE · 1.84 GB](https://github.com/huwei040614/folio-releases/releases/download/v0.20.0/Folio-Setup-0.20.0-x64.exe) | 随包提供 | [下载 ZIP](https://github.com/huwei040614/folio-releases/releases/download/v0.20.0/Folio-Portable-0.20.0-x64.zip) |
+| **完整版 · ARM64** | [下载 EXE · 1.83 GB](https://github.com/huwei040614/folio-releases/releases/download/v0.20.0/Folio-Setup-0.20.0-arm64.exe) | 随包提供 | [下载 ZIP](https://github.com/huwei040614/folio-releases/releases/download/v0.20.0/Folio-Portable-0.20.0-arm64.zip) |
 
-不确定选哪一版？在 Windows 设置中搜索「系统类型」，查看处理器架构。免安装版请完整解压到新文件夹，再运行 `Folio.exe`。
+Intel 和 AMD 电脑通常选 **x64**，Windows on Arm 设备选 **ARM64**。不确定时，在 Windows 设置中搜索「系统类型」。免安装版请完整解压到新文件夹，再运行 `Folio.exe`。
 
-[查看 0.20.0 全部文件](https://github.com/huwei040614/folio-releases/releases/tag/v0.20.0)　 · 　[下载 SHA-256 校验表](https://github.com/huwei040614/folio-releases/releases/download/v0.20.0/SHA256SUMS.txt)　 · 　[浏览历史版本](https://github.com/huwei040614/folio-releases/releases)
+轻量版是 0.20.0 的修订构建，另有阅读工具栏重影修复和开书过渡优化。原版文件仍保留，同版本不会触发自动升级。两版的混元 7B 都需要另行下载，约 5.15 GB。
+
+[全部发布文件](https://github.com/huwei040614/folio-releases/releases/tag/v0.20.0)　 · 　[轻量版 SHA-256](https://github.com/huwei040614/folio-releases/releases/download/v0.20.0/Folio-Setup-0.20.0-x64-Lite.exe.sha256)　 · 　[完整版 SHA-256](https://github.com/huwei040614/folio-releases/releases/download/v0.20.0/SHA256SUMS.txt)　 · 　[历史版本](https://github.com/huwei040614/folio-releases/releases)
+
+### 在轻量版中启用混元
+
+首次启动不会自动下载大模型。需要混元翻译时，按以下步骤操作一次，之后可以离线使用。
+
+1. 打开 **设置 → 翻译模型**，在「本地部署」中选择 **混元 1.8B**。
+2. 点击 **一键部署并使用**。Folio 会从腾讯在 Hugging Face 上的模型仓库下载文件，校验 SHA-256，成功后自动启用。下载期间请保持软件运行，可点击「暂停部署」，稍后再点「继续部署」。
+3. 看到 **使用中** 后，点击 **本机试跑** 检查译文和速度。若模型已在数据目录中，直接点「使用本地」即可。
+
+<details>
+<summary><strong>从完整版切换，或手动安装已有的 1.8B 模型</strong></summary>
+
+**覆盖安装前**，先在「设置 → 通用设置 → 本地存储」点击「打开文件夹」，找到 Folio 的数据目录。完整版随附的模型位于程序安装目录下的 `resources\translation-assets\`，覆盖安装会替换这个目录。
+
+1. 从上述安装目录复制 `Hy-MT3-1.8B-Q4_K_M.gguf`，或在能联网的设备上[下载指定版本的模型](https://huggingface.co/tencent/Hy-MT3-1.8B-GGUF/resolve/02969629feae5b30a9c084179517a5de188f8862/Hy-MT3-1.8B-Q4_K_M.gguf)。
+2. 在数据目录下创建以下文件夹，按原文件名放入模型。已有相同模型时无需再次复制。
+
+~~~text
+models/
+└── Hy-MT3-1.8B/
+    └── Hy-MT3-1.8B-Q4_K_M.gguf
+~~~
+
+3. 从系统托盘退出 Folio。如需切换版本，此时再安装轻量版。重新打开软件，在「设置 → 翻译模型」中选择「混元 1.8B」。
+
+手动复制时可用 PowerShell 的 `Get-FileHash` 核对模型文件的 SHA-256。
+
+~~~text
+bae6e591103654ff43ef0de7d1492f6e6df1f955505f6bb2cc52e86fc399a942
+~~~
+
+</details>
 
 <details>
 <summary><strong>升级、离线词库与兼容性说明</strong></summary>
@@ -32,7 +69,7 @@
 - **升级**　可在「设置 → 通用设置 → 软件更新」检查更新。手动升级前建议导出整库备份，从系统托盘退出 Folio，再运行安装包。
 - **离线词库**　基础词典随应用提供。可在「查词 → 词库下载」扩展词库，或下载 [WordNet](https://github.com/huwei040614/folio-releases/releases/download/v0.20.0/wn.foliolex) 和 [Wiktionary](https://github.com/huwei040614/folio-releases/releases/download/v0.20.0/wiki.foliolex) 后在词库面板导入，无需解压。
 - **ARM64**　混元本地推理组件依赖 Windows 的 x64 兼容支持，显卡加速取决于设备与驱动。
-- **文件校验**　安装程序未进行 Windows 代码签名，系统可能提示未知发布者。可使用上方 SHA-256 校验表核对下载文件。应用更新清单已单独签名。
+- **文件校验**　安装程序未进行 Windows 代码签名，系统可能提示未知发布者。请使用对应版本的 SHA-256 校验文件核对下载内容。应用更新清单已单独签名。
 
 </details>
 
