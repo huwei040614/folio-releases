@@ -1,19 +1,98 @@
 <p align="center">
-  <img src="assets/folio-chibi.png" width="96" alt="Folio 的读书少女">
+  <img src="assets/folio-chibi.png" width="84" alt="Folio 读书少女">
 </p>
-<h1 align="center">Folio</h1>
-<p align="center"><strong>在 Windows 上读外刊、原著与 PDF</strong></p>
-<p align="center">从一页英文开始，随手查词、对照译文，把值得重读的句子留在笔记里。</p>
+<h1 align="center">Folio · 外刊与原著阅读器</h1>
+<p align="center"><strong>读英文，随手查词，把值得记住的句子带进下一次复习。</strong></p>
+<p align="center">Windows 10 / 11　 · 　x64 / ARM64　 · 　PDF / EPUB / MOBI　 · 　v0.20.1</p>
 <p align="center">
-  <a href="https://github.com/huwei040614/folio-releases/releases/download/v0.20.1/Folio-Setup-0.20.1-x64-Lite.exe"><strong>推荐轻量版 · 445 MB</strong></a>　 · 　<a href="https://github.com/huwei040614/folio-releases/releases/download/v0.20.1/Folio-Setup-0.20.1-x64.exe"><strong>完整版 · 1.77 GB</strong></a>　 · 　
-  <a href="#下载与安装">其他版本</a>　 · 　
-  <a href="#界面一览">界面一览</a>　 · 　
-  <a href="#更新日志">更新日志</a>
+  <a href="https://github.com/huwei040614/folio-releases/releases/download/v0.20.1/Folio-Setup-0.20.1-x64-Lite.exe"><strong>下载轻量版 · x64 · 445 MB</strong></a>　 · 　
+  <a href="https://github.com/huwei040614/folio-releases/releases/download/v0.20.1/Folio-Setup-0.20.1-x64.exe">完整版 · x64</a>　 · 　
+  <a href="#下载与安装">ARM64 与免安装版</a>
 </p>
+
+<a href="assets/0.20.0/08-walden.png"><img src="assets/0.20.0/08-walden.png" alt="《瓦尔登湖》双语阅读界面，英文原文下方按段落显示中文译文" width="100%"></a>
+
+<p align="center"><sub>《瓦尔登湖》双语对照　 · 　译文紧跟原段落，读懂后随时回到纯英文</sub></p>
+
+<p align="center"><a href="#阅读与精读">阅读与精读</a>　 / 　<a href="#生词与闪卡">生词与闪卡</a>　 / 　<a href="#界面一览">书架与偏好</a>　 / 　<a href="#下载与安装">下载安装</a>　 / 　<a href="#更新日志">更新日志</a></p>
+
+## 阅读与精读
+
+拿到一期英文杂志，可以先用 **PDF 原版** 浏览版面，遇到多栏长文就切到 **文字重排**，调整字号和行距。同一段在两种版式下共用查询记录，切回原版时也能在段落附近查看译文。
+
+| 阅读时 | 在 Folio 里可以这样做 |
+| :--- | :--- |
+| 快速通读 | 打开 PDF 或无 DRM 的 EPUB、MOBI 文字书，按习惯滚动、翻页或逐段阅读。 |
+| 碰到生词 | 点词查看释义与发音，连同原句一起保存。同一个词再次出现时，可以追加新的例句。 |
+| 遇到长句 | 打开逐句精读，对照译文、句子主干和修饰关系。侧栏可拖动调宽，也可暂时收起。 |
+| 想比较几种译法 | 查看同一句的历史查询，筛选并保留喜欢的结果。内置翻译可离线使用，也可以选混元或自行配置 AI 服务。 |
+| 重新读到这里 | 从划线、笔记和精读记录回到原文，继续朗读、听写或回译。 |
+
+## 生词与闪卡
+
+读到一句值得记住的话，选中它就能直接制卡。只想先把词存下来，也可以等读完一章，再从生词本批量挑选。
+
+| **生词本** | **Anki 闪卡** | **精读回看** |
+| :--- | :--- | :--- |
+| 看释义、听发音、对照书中例句，按到期情况复习。 | 把单词或句子放进默认、自建或已有卡包。翻面生成的句子译文可继续编辑。 | 留下难句，下一次先回想，再对照译文和原文。 |
+
+**准备英语考试时**，还可以从「试题中心」打开非听力真题，分开保存翻译和写作草稿，下次从上一次的作答位置继续。
+
+## 界面一览
 
 <a href="assets/0.20.0/01-home.png"><img src="assets/0.20.0/01-home.png" alt="Folio 浅色书架，显示上次阅读、学习任务和近 28 天的阅读记录" width="100%"></a>
 
-<p align="center"><sub>Folio 0.20.1　 · 　Windows x64 / ARM64　 · 　0.20.0 截图中的书架分组和阅读时长使用演示数据</sub></p>
+<p align="center"><sub>书架首页　 · 　最近阅读、今日学习任务与近 28 天的阅读记录　 · 　以下为 0.20.0 演示数据，点击图片可放大</sub></p>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="assets/0.20.0/02-shelf.png"><img src="assets/0.20.0/02-shelf.png" alt="拖放整理" width="100%"></a>
+      <br><strong>拖放整理</strong><br>拖到封面中央松手即可成格，拖到边缘或间隙可以换位。
+    </td>
+    <td width="50%" valign="top">
+      <a href="assets/0.20.0/03-gallery.png"><img src="assets/0.20.0/03-gallery.png" alt="悬浮书架格" width="100%"></a>
+      <br><strong>悬浮书架格</strong><br>滚轮切换封面，点击中间的一本开始阅读。拖到周围空白处即可移出。
+    </td>
+  </tr>
+</table>
+
+阅读日历可以在山水和书脊之间切换。点一下侧栏的读书少女，她会和小船上的白兔交换位置。再点一下船里的她，就能回到书架旁。
+
+<details>
+<summary><strong>展开查看夜间书架与纸张偏好</strong></summary>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="assets/0.20.0/04-night.png"><img src="assets/0.20.0/04-night.png" alt="夜间书架" width="100%"></a>
+      <br><strong>夜间书架</strong><br>点击侧栏的日夜开关，书架和侧栏随之切换配色。
+    </td>
+    <td width="50%" valign="top">
+      <a href="assets/0.20.0/05-preferences.png"><img src="assets/0.20.0/05-preferences.png" alt="阅读偏好" width="100%"></a>
+      <br><strong>阅读偏好</strong><br>选择滚动或翻页，自定义纸张、字号、行距和阅读痕迹。
+    </td>
+  </tr>
+</table>
+
+</details>
+
+### 离线翻译与本地书库
+
+两版都带有离线词典、Bergamot 和 OPUS-MT。书刊、笔记和学习记录保存在本机，可在「设置 → 通用设置 → 本地存储」查看或更改位置。使用自行配置的在线 AI 时，相关文本会发送到所选服务。
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="assets/0.20.0/06-translation.png"><img src="assets/0.20.0/06-translation.png" alt="翻译模型" width="100%"></a>
+      <br><strong>翻译模型</strong><br>选择内置翻译、混元本地部署或自配 AI 服务，还能用例句对比翻译效果。
+    </td>
+    <td width="50%" valign="top">
+      <a href="assets/0.20.0/07-backup.png"><img src="assets/0.20.0/07-backup.png" alt="书库备份" width="100%"></a>
+      <br><strong>书库备份</strong><br>整库迁移时保留原文件与阅读记录，也可以单独导出学习资料。
+    </td>
+  </tr>
+</table>
 
 ## 下载与安装
 
@@ -76,55 +155,6 @@ bae6e591103654ff43ef0de7d1492f6e6df1f955505f6bb2cc52e86fc399a942
 
 </details>
 
-## 界面一览
-
-### 从书架挑一本书
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="assets/0.20.0/02-shelf.png"><img src="assets/0.20.0/02-shelf.png" alt="拖放整理" width="100%"></a>
-      <br><strong>拖放整理</strong><br>拖到封面中央松手即可成格，拖到边缘或间隙可以换位。
-    </td>
-    <td width="50%" valign="top">
-      <a href="assets/0.20.0/03-gallery.png"><img src="assets/0.20.0/03-gallery.png" alt="悬浮书架格" width="100%"></a>
-      <br><strong>悬浮书架格</strong><br>滚轮切换封面，点击中间的一本开始阅读。拖到周围空白处即可移出。
-    </td>
-  </tr>
-</table>
-
-### 原文与译文，逐段对照
-
-<a href="assets/0.20.0/08-walden.png"><img src="assets/0.20.0/08-walden.png" alt="《瓦尔登湖》双语阅读界面，英文原文下方按段落显示中文译文" width="100%"></a>
-
-遇到长句时，可以留在原文位置对照译文，或进入逐句精读。查过的词和写下的笔记都能回到原文复习。
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="assets/0.20.0/04-night.png"><img src="assets/0.20.0/04-night.png" alt="夜间书架" width="100%"></a>
-      <br><strong>夜间书架</strong><br>点击侧栏的日夜开关，书架和侧栏随之切换配色。
-    </td>
-    <td width="50%" valign="top">
-      <a href="assets/0.20.0/05-preferences.png"><img src="assets/0.20.0/05-preferences.png" alt="阅读偏好" width="100%"></a>
-      <br><strong>阅读偏好</strong><br>选择滚动或翻页，自定义纸张、字号、行距和阅读痕迹。
-    </td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="assets/0.20.0/06-translation.png"><img src="assets/0.20.0/06-translation.png" alt="翻译模型" width="100%"></a>
-      <br><strong>翻译模型</strong><br>选择内置翻译、混元本地部署或自配 AI 服务，还能用例句对比翻译效果。
-    </td>
-    <td width="50%" valign="top">
-      <a href="assets/0.20.0/07-backup.png"><img src="assets/0.20.0/07-backup.png" alt="书库备份" width="100%"></a>
-      <br><strong>书库备份</strong><br>整库迁移时保留原文件与阅读记录，也可以单独导出学习资料。
-    </td>
-  </tr>
-</table>
-
 ## 更新日志
 
 ### [0.20.1](https://github.com/huwei040614/folio-releases/releases/tag/v0.20.1)　模型管理与分版更新
@@ -136,6 +166,9 @@ bae6e591103654ff43ef0de7d1492f6e6df1f955505f6bb2cc52e86fc399a942
 - 轻量版和完整版分开检查更新，分别校验 Windows 架构、版本类型、签名与安装包完整性。
 - 从本版起，已安装的完整版自动更新时会先校验并保留已有的 1.8B 模型，再下载不含权重的更新包。独立部署的模型保存在数据目录。
 - 修复快速切换阅读工具时的正文重影，优化从书架与书架格打开书籍的过渡。
+
+<details>
+<summary><strong>0.20.0 · 阅读回看与闪卡　 / 　0.19.1 · 自由书架　 / 　更早版本</strong></summary>
 
 ### [0.20.0](https://github.com/huwei040614/folio-releases/releases/tag/v0.20.0)　阅读回看与闪卡
 
@@ -163,6 +196,8 @@ bae6e591103654ff43ef0de7d1492f6e6df1f955505f6bb2cc52e86fc399a942
 | [0.18.2](https://github.com/huwei040614/folio-releases/releases/tag/v0.18.2) | **Windows 双架构** | 增加 Windows ARM64 版本，按架构提供安装和免安装包。升级时校验签名更新清单。 |
 | [0.18.1](https://github.com/huwei040614/folio-releases/releases/tag/v0.18.1) | **新手引导** | 加入从书架开始的 28 步交互引导，按章节练习阅读、查词、提问与逐句精读。 |
 | [0.18.0](https://github.com/huwei040614/folio-releases/releases/tag/v0.18.0) | **上下文查词与离线词库** | 查词时保留原文语境，同一生词可以追加多条例句。支持扩展 WordNet、Wiktionary 离线词库和导入 MDX 词典。 |
+
+</details>
 
 ---
 
