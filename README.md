@@ -3,10 +3,10 @@
 </p>
 <h1 align="center">Folio · 外刊与原著阅读器</h1>
 <p align="center"><strong>读英文，随手查词，把值得记住的句子带进下一次复习。</strong></p>
-<p align="center">Windows 10 / 11　 · 　x64 / ARM64　 · 　PDF / EPUB / MOBI　 · 　v0.20.1</p>
+<p align="center">Windows 10 / 11　 · 　x64 / ARM64　 · 　PDF / EPUB / MOBI　 · 　v0.20.2</p>
 <p align="center">
-  <a href="https://github.com/huwei040614/folio-releases/releases/download/v0.20.1/Folio-Setup-0.20.1-x64-Lite.exe"><strong>下载轻量版 · x64 · 445 MB</strong></a>　 · 　
-  <a href="https://github.com/huwei040614/folio-releases/releases/download/v0.20.1/Folio-Setup-0.20.1-x64.exe">完整版 · x64</a>　 · 　
+  <a href="https://github.com/huwei040614/folio-releases/releases/download/v0.20.2/Folio-Setup-0.20.2-x64-Lite.exe"><strong>下载轻量版 · x64 · 445 MB</strong></a>　 · 　
+  <a href="https://github.com/huwei040614/folio-releases/releases/download/v0.20.2/Folio-Setup-0.20.2-x64.exe">完整版 · x64</a>　 · 　
   <a href="#下载与安装">ARM64 与免安装版</a>
 </p>
 
@@ -100,10 +100,10 @@
 
 | Windows 设备 | 版本 | 安装包 | 免安装版 |
 | :--- | :--- | :--- | :--- |
-| Intel / AMD · x64 | **轻量版** | [EXE · 445 MB](https://github.com/huwei040614/folio-releases/releases/download/v0.20.1/Folio-Setup-0.20.1-x64-Lite.exe) | [下载 ZIP](https://github.com/huwei040614/folio-releases/releases/download/v0.20.1/Folio-Portable-0.20.1-x64-Lite.zip) |
-| Intel / AMD · x64 | 完整版 | [EXE · 1.77 GB](https://github.com/huwei040614/folio-releases/releases/download/v0.20.1/Folio-Setup-0.20.1-x64.exe) | [下载 ZIP](https://github.com/huwei040614/folio-releases/releases/download/v0.20.1/Folio-Portable-0.20.1-x64.zip) |
-| Windows on Arm · ARM64 | **轻量版** | [EXE · 439 MB](https://github.com/huwei040614/folio-releases/releases/download/v0.20.1/Folio-Setup-0.20.1-arm64-Lite.exe) | [下载 ZIP](https://github.com/huwei040614/folio-releases/releases/download/v0.20.1/Folio-Portable-0.20.1-arm64-Lite.zip) |
-| Windows on Arm · ARM64 | 完整版 | [EXE · 1.77 GB](https://github.com/huwei040614/folio-releases/releases/download/v0.20.1/Folio-Setup-0.20.1-arm64.exe) | [下载 ZIP](https://github.com/huwei040614/folio-releases/releases/download/v0.20.1/Folio-Portable-0.20.1-arm64.zip) |
+| Intel / AMD · x64 | **轻量版** | [EXE · 445 MB](https://github.com/huwei040614/folio-releases/releases/download/v0.20.2/Folio-Setup-0.20.2-x64-Lite.exe) | [下载 ZIP](https://github.com/huwei040614/folio-releases/releases/download/v0.20.2/Folio-Portable-0.20.2-x64-Lite.zip) |
+| Intel / AMD · x64 | 完整版 | [EXE · 1.77 GB](https://github.com/huwei040614/folio-releases/releases/download/v0.20.2/Folio-Setup-0.20.2-x64.exe) | [下载 ZIP](https://github.com/huwei040614/folio-releases/releases/download/v0.20.2/Folio-Portable-0.20.2-x64.zip) |
+| Windows on Arm · ARM64 | **轻量版** | [EXE · 439 MB](https://github.com/huwei040614/folio-releases/releases/download/v0.20.2/Folio-Setup-0.20.2-arm64-Lite.exe) | [下载 ZIP](https://github.com/huwei040614/folio-releases/releases/download/v0.20.2/Folio-Portable-0.20.2-arm64-Lite.zip) |
+| Windows on Arm · ARM64 | 完整版 | [EXE · 1.77 GB](https://github.com/huwei040614/folio-releases/releases/download/v0.20.2/Folio-Setup-0.20.2-arm64.exe) | [下载 ZIP](https://github.com/huwei040614/folio-releases/releases/download/v0.20.2/Folio-Portable-0.20.2-arm64.zip) |
 
 不确定架构时，在 Windows 设置中搜索「系统类型」。免安装版请完整解压至新文件夹，再运行 `Folio.exe`。
 
@@ -111,7 +111,7 @@
 
 从 0.20.1 起，安装版会沿用当前版本类型和处理器架构。完整版自动升级时，如已具备可用的混元 1.8B，会先校验并保留模型，再下载不含模型的更新包。
 
-[全部发布文件](https://github.com/huwei040614/folio-releases/releases/tag/v0.20.1)　 · 　[SHA-256 校验清单](https://github.com/huwei040614/folio-releases/releases/download/v0.20.1/SHA256SUMS.txt)　 · 　[历史版本](https://github.com/huwei040614/folio-releases/releases)
+[全部发布文件](https://github.com/huwei040614/folio-releases/releases/tag/v0.20.2)　 · 　[SHA-256 校验清单](https://github.com/huwei040614/folio-releases/releases/download/v0.20.2/SHA256SUMS.txt)　 · 　[历史版本](https://github.com/huwei040614/folio-releases/releases)
 
 ### 在轻量版中启用混元
 
@@ -149,13 +149,23 @@ bae6e591103654ff43ef0de7d1492f6e6df1f955505f6bb2cc52e86fc399a942
 <summary><strong>升级、离线词库与兼容性说明</strong></summary>
 
 - **升级**　可在「设置 → 通用设置 → 软件更新」检查更新。手动升级前建议导出整库备份，从系统托盘退出 Folio，再运行安装包。
-- **离线词库**　基础词典随应用提供。可在「查词 → 词库下载」扩展词库，或下载 [WordNet](https://github.com/huwei040614/folio-releases/releases/download/v0.20.1/wn.foliolex) 和 [Wiktionary](https://github.com/huwei040614/folio-releases/releases/download/v0.20.1/wiki.foliolex) 后在词库面板导入，无需解压。
+- **离线词库**　基础词典随应用提供。可在「查词 → 词库下载」扩展词库，或下载 [WordNet](https://github.com/huwei040614/folio-releases/releases/download/v0.20.2/wn.foliolex) 和 [Wiktionary](https://github.com/huwei040614/folio-releases/releases/download/v0.20.2/wiki.foliolex) 后在词库面板导入，无需解压。
 - **ARM64**　混元本地推理组件依赖 Windows 的 x64 兼容支持，显卡加速取决于设备与驱动。
 - **文件校验**　安装程序未进行 Windows 代码签名，系统可能提示未知发布者。请使用对应版本的 SHA-256 校验文件核对下载内容。应用更新清单已单独签名。
 
 </details>
 
 ## 更新日志
+
+### [0.20.2](https://github.com/huwei040614/folio-releases/releases/tag/v0.20.2)　PDF 阅读与界面切换
+
+- **回到原版**　优化从文字重排切回 PDF 原版时的页面加载与过渡，减少等待时的空白。
+- **切换阅读方式**　调整泛读与精读侧栏的布局变化，减少连续点击工具按钮时的闪动。
+- **多标签阅读**　改进切换标签时的工具状态恢复、页面定位和缩放体验。
+
+<details>
+<summary><strong>0.20.1 · 模型管理与分版更新</strong></summary>
+
 
 ### [0.20.1](https://github.com/huwei040614/folio-releases/releases/tag/v0.20.1)　模型管理与分版更新
 
@@ -166,6 +176,8 @@ bae6e591103654ff43ef0de7d1492f6e6df1f955505f6bb2cc52e86fc399a942
 - 轻量版和完整版分开检查更新，分别校验 Windows 架构、版本类型、签名与安装包完整性。
 - 从本版起，已安装的完整版自动更新时会先校验并保留已有的 1.8B 模型，再下载不含权重的更新包。独立部署的模型保存在数据目录。
 - 修复快速切换阅读工具时的正文重影，优化从书架与书架格打开书籍的过渡。
+
+</details>
 
 <details>
 <summary><strong>0.20.0 · 阅读回看与闪卡　 / 　0.19.1 · 自由书架　 / 　更早版本</strong></summary>
